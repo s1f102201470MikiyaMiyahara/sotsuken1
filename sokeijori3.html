@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>早慶上理 3クラス感情スコア比較（8項目）</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f7f9;
+        }
+        .graph-container {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .graph-container:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+
+    <div class="max-w-7xl mx-auto">
+        <header class="mb-10 text-center">
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-gray-800 mb-2">早慶上理 3クラス感情スコア比較</h1>
+            <p class="text-lg text-gray-600">大学レビュー本文からの感情分析結果 (ネガティブ/中立/ポジティブ)</p>
+            <div class="mt-4">
+                <a href="sotsuken.html" class="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-sm text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition duration-150 ease-in-out">
+                    &larr; 大学グループ選択に戻る
+                </a>
+            </div>
+        </header>
+
+        <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
+            <!-- グラフ画像をここに配置します -->
+            <!-- ファイル名のプレフィックスは 'comparison_sokeijori_' -->
+            
+            <div class="graph-container bg-white p-6 rounded-xl shadow-lg border border-gray-200">
+                <h2 class="text-xl font-semibold text-gray-700 mb-4">総合評価</h2>
+                <img src="3_comparison_sokeijori_総合評価.png" alt="総合評価の感情スコア比較グラフ" class="w-full h-auto rounded-lg">
+            </div>
+            
+            <div class="graph-container bg-white p-6 rounded-xl shadow-lg border border-gray-200">
+                <h2 class="text-xl font-semibold text-gray-700 mb-4">講義・授業</h2>
+                <img src="3_comparison_sokeijori_講義・授業.png" alt="講義・授業の感情スコア比較グラフ" class="w-full h-auto rounded-lg">
+            </div>
+
+            <div class="graph-container bg-white p-6 rounded-xl shadow-lg border border-gray-200">
+                <h2 class="text-xl font-semibold text-gray-700 mb-4">研究室・ゼミ</h2>
+                <img src="3_comparison_sokeijori_研究室・ゼミ.png" alt="研究室・ゼミの感情スコア比較グラフ" class="w-full h-auto rounded-lg">
+            </div>
+
+            <div class="graph-container bg-white p-6 rounded-xl shadow-lg border border-gray-200">
+                <h2 class="text-xl font-semibold text-gray-700 mb-4">就職・進学</h2>
+                <img src="3_comparison_sokeijori_就職・進学.png" alt="就職・進学の感情スコア比較グラフ" class="w-full h-auto rounded-lg">
+            </div>
+
+            <div class="graph-container bg-white p-6 rounded-xl shadow-lg border border-gray-200">
+                <h2 class="text-xl font-semibold text-gray-700 mb-4">アクセス・立地</h2>
+                <img src="3_comparison_sokeijori_アクセス・立地.png" alt="アクセス・立地の感情スコア比較グラフ" class="w-full h-auto rounded-lg">
+            </div>
+            
+            <div class="graph-container bg-white p-6 rounded-xl shadow-lg border border-gray-200">
+                <h2 class="text-xl font-semibold text-gray-700 mb-4">施設・設備</h2>
+                <img src="3_comparison_sokeijori_施設・設備.png" alt="施設・設備の感情スコア比較グラフ" class="w-full h-auto rounded-lg">
+            </div>
+
+            <div class="graph-container bg-white p-6 rounded-xl shadow-lg border border-gray-200">
+                <h2 class="text-xl font-semibold text-gray-700 mb-4">友人・恋愛</h2>
+                <img src="3_comparison_sokeijori_友人・恋愛.png" alt="友人・恋愛の感情スコア比較グラフ" class="w-full h-auto rounded-lg">
+            </div>
+
+            <div class="graph-container bg-white p-6 rounded-xl shadow-lg border border-gray-200">
+                <h2 class="text-xl font-semibold text-gray-700 mb-4">学生生活</h2>
+                <img src="3_comparison_sokeijori_学生生活.png" alt="学生生活の感情スコア比較グラフ" class="w-full h-auto rounded-lg">
+            </div>
+        </main>
+
+        <footer class="mt-10 pt-6 border-t border-gray-300 text-center text-gray-500">
+            <p>卒業研究データ可視化 | 早慶上理 (Waseda, Keio, Sophia, TUS) グループ</p>
+        </footer>
+    </div>
+</body>
+</html>

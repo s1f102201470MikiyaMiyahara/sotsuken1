@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>卒業研究 メインページ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* CSSカスタムスタイル */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f7f9;
+        }
+        /* リンクボタンの共通トランジション */
+        .link-button {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+        }
+        /* グループごとの色 (背景色に使用) */
+        .group-sokejori { background-color: #008080; } /* 濃い青緑 (早慶上理) */
+        .group-march { background-color: #cc0000; } /* 濃い赤 (MARCH) */
+        .group-kandoritsu { background-color: #800080; } /* 濃い紫 (関関同立) */
+        .group-tocky { background-color: #006400; } /* 濃い緑 (TOCKY) */
+        .group-nittokomasen { background-color: #4A5568; } /* 濃いグレー (日東駒専) */
+
+        /* ホバー時の色 (背景色に使用) */
+        .group-sokejori:hover { background-color: #006666; }
+        .group-march:hover { background-color: #b30000; }
+        .group-kandoritsu:hover { background-color: #660066; }
+        .group-tocky:hover { background-color: #005000; }
+        .group-nittokomasen:hover { background-color: #2D3748; }
+
+        /* グループセクションのボーダー色 */
+        .border-nittokomasen { border-color: #4A5568; }
+        .border-march { border-color: #cc0000; }
+        .border-sokejori { border-color: #008080; }
+        .border-kandoritsu { border-color: #800080; }
+        .border-tocky { border-color: #006400; }
+        
+        /* グループセクションのテキスト色 */
+        .text-nittokomasen { color: #4A5568; }
+        .text-march { color: #cc0000; }
+        .text-sokejori { color: #008080; }
+        .text-kandoritsu { color: #800080; }
+        .text-tocky { color: #006400; }
+
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4">
+    <div class="w-full max-w-3xl bg-white p-8 rounded-xl shadow-2xl">
+        <h1 class="text-4xl font-extrabold text-gray-800 mb-6 border-b-4 border-indigo-600 pb-3 text-center">
+            🎓 卒業研究 資料・分析結果ハブ
+        </h1>
+
+        <div class="text-center mb-8">
+            <p class="text-xl text-gray-700 font-bold mb-3">項目別 感情スコア比較分析 (<span class="text-purple-600">3クラス</span> / <span class="text-indigo-600">8クラス</span>)</p>
+            <p class="text-sm text-gray-500 font-medium">表示したい大学グループと分析クラスを選択してください。</p>
+        </div>
+
+        <nav class="space-y-6">
+            
+            <!-- ====== 1. 日東駒専 グループ ====== -->
+            <div class="rounded-xl p-5 shadow-xl border-t-8 border-nittokomasen bg-gray-50">
+                <h2 class="text-2xl font-extrabold text-nittokomasen mb-4">日東駒専</h2>
+                <p class="text-sm text-gray-500 mb-4">(日本, 東洋, 駒澤, 専修)</p>
+                <div class="space-y-3">
+                    <!-- 3クラス リンク -->
+                    <a href="nittokomasen3.html" class="link-button group-nittokomasen block text-white font-extrabold py-3 px-6 rounded-xl text-lg text-center transition duration-300 transform hover:scale-[1.01] shadow-md">
+                        3クラス分類 (Positive / Negative / Neutral)
+                    </a>
+                    <!-- 8クラス リンク -->
+                    <a href="nittokomasen8.html" class="link-button group-nittokomasen block text-white font-extrabold py-3 px-6 rounded-xl text-lg text-center transition duration-300 transform hover:scale-[1.01] shadow-md">
+                        8クラス分類 
+                    </a>
+                </div>
+            </div>
+            
+            <!-- ====== 2. MARCH グループ ====== -->
+            <div class="rounded-xl p-5 shadow-xl border-t-8 border-march bg-red-50">
+                <h2 class="text-2xl font-extrabold text-march mb-4">MARCH</h2>
+                <p class="text-sm text-gray-500 mb-4">(明治, 青山学院, 立教, 中央, 法政)</p>
+                <div class="space-y-3">
+                    <!-- 3クラス リンク -->
+                    <a href="march3.html" class="link-button group-march block text-white font-extrabold py-3 px-6 rounded-xl text-lg text-center transition duration-300 transform hover:scale-[1.01] shadow-md">
+                        3クラス分類 (Positive / Negative / Neutral)
+                    </a>
+                    <!-- 8クラス リンク -->
+                    <a href="march8.html" class="link-button group-march block text-white font-extrabold py-3 px-6 rounded-xl text-lg text-center transition duration-300 transform hover:scale-[1.01] shadow-md">
+                        8クラス分類 
+                    </a>
+                </div>
+            </div>
+
+            <!-- ====== 3. 早慶上理 グループ ====== -->
+            <div class="rounded-xl p-5 shadow-xl border-t-8 border-sokejori bg-teal-50">
+                <h2 class="text-2xl font-extrabold text-sokejori mb-4">早慶上理</h2>
+                <p class="text-sm text-gray-500 mb-4">(早稲田, 慶應義塾, 上智, 東京理科)</p>
+                <div class="space-y-3">
+                    <!-- 3クラス リンク -->
+                    <a href="sokeijori3.html" class="link-button group-sokejori block text-white font-extrabold py-3 px-6 rounded-xl text-lg text-center transition duration-300 transform hover:scale-[1.01] shadow-md">
+                        3クラス分類 (Positive / Negative / Neutral)
+                    </a>
+                    <!-- 8クラス リンク -->
+                    <a href="sokeijori8.html" class="link-button group-sokejori block text-white font-extrabold py-3 px-6 rounded-xl text-lg text-center transition duration-300 transform hover:scale-[1.01] shadow-md">
+                        8クラス分類 
+                    </a>
+                </div>
+            </div>
+
+            <!-- ====== 4. 関関同立 グループ ====== -->
+            <div class="rounded-xl p-5 shadow-xl border-t-8 border-kandoritsu bg-purple-50">
+                <h2 class="text-2xl font-extrabold text-kandoritsu mb-4">関関同立</h2>
+                <p class="text-sm text-gray-500 mb-4">(関西, 関西学院, 同志社, 立命館)</p>
+                <div class="space-y-3">
+                    <!-- 3クラス リンク -->
+                    <a href="kankandoritsu3.html" class="link-button group-kandoritsu block text-white font-extrabold py-3 px-6 rounded-xl text-lg text-center transition duration-300 transform hover:scale-[1.01] shadow-md">
+                        3クラス分類 (Positive / Negative / Neutral)
+                    </a>
+                    <!-- 8クラス リンク -->
+                    <a href="kankandoritsu8.html" class="link-button group-kandoritsu block text-white font-extrabold py-3 px-6 rounded-xl text-lg text-center transition duration-300 transform hover:scale-[1.01] shadow-md">
+                        8クラス分類
+                    </a>
+                </div>
+            </div>
+
+            <!-- ====== 5. TOCKY グループ ====== -->
+            <div class="rounded-xl p-5 shadow-xl border-t-8 border-tocky bg-green-50">
+                <h2 class="text-2xl font-extrabold text-tocky mb-4">TOCKY</h2>
+                <p class="text-sm text-gray-500 mb-4">(筑波, お茶の水女子, 千葉, 神戸, 横浜国立)</p>
+                <div class="space-y-3">
+                    <!-- 3クラス リンク -->
+                    <a href="tocky3.html" class="link-button group-tocky block text-white font-extrabold py-3 px-6 rounded-xl text-lg text-center transition duration-300 transform hover:scale-[1.01] shadow-md">
+                        3クラス分類 (Positive / Negative / Neutral)
+                    </a>
+                    <!-- 8クラス リンク -->
+                    <a href="tocky8.html" class="link-button group-tocky block text-white font-extrabold py-3 px-6 rounded-xl text-lg text-center transition duration-300 transform hover:scale-[1.01] shadow-md">
+                        8クラス分類 
+                    </a>
+                </div>
+            </div>
+
+        </nav>
+        
+        <div class="mt-8 text-center text-sm text-gray-400">
+            <p>※分析結果の閲覧には、対応するPNG画像ファイルが必要です。</p>
+        </div>
+
+    </div>
+</body>
+</html>
